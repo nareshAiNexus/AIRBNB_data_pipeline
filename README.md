@@ -152,7 +152,7 @@ Jinja macros help keep transformation logic reusable and metadata-driven.
 ### Install dependencies
 
 ```bash
-git clone https://github.com/nareshAiNexus/AIRBNB_data_pipeline.git
+git clone https://github.com/nareshAiNexus/airbnb_data_pipeline.git
 cd d:\dbt_project\airbnb
 python -m venv .venv
 .venv\Scripts\activate
